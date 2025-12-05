@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>R Brasher</title>
+    <link>/</link>
+    <description>Recent content on R Brasher</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <copyright>© 2025 R Brasher</copyright>
+    <lastBuildDate>Fri, 29 Aug 2025 16:00:00 -0700</lastBuildDate>
+    <atom:link href="/index.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Inducted</title>
+      <link>/games/minecraft/inducted/</link>
+      <pubDate>Thu, 18 Sep 2025 20:27:20 -0700</pubDate>
+      <guid>/games/minecraft/inducted/</guid>
+      <description>&lt;p&gt;
+
+  
+  &lt;img src="/games/minecraft/inducted/spawning_hu_c9233e3ebc597963.jpeg" alt="Spawning" style="width:100%; border-radius: 10%;" /&gt;
+&lt;/p&gt;
+&lt;p&gt;My introduction to Minecraft came through a friend who clearly loved the game. He showed me the vast landscapes he had explored, the tunnels he had carved through the Nether, and the bases he had already built. It was obvious how much enjoyment he found in it, and I could tell that for me the experience would be even more addictive than it was for him. As an engineer who delights in building systems and structures, I knew at once that Minecraft’s mix of exploration, survival, and creation would consume me.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>
+
+  
+  <img src="/games/minecraft/inducted/spawning_hu_c9233e3ebc597963.jpeg" alt="Spawning" style="width:100%; border-radius: 10%;" />
+</p>
+<p>My introduction to Minecraft came through a friend who clearly loved the game. He showed me the vast landscapes he had explored, the tunnels he had carved through the Nether, and the bases he had already built. It was obvious how much enjoyment he found in it, and I could tell that for me the experience would be even more addictive than it was for him. As an engineer who delights in building systems and structures, I knew at once that Minecraft’s mix of exploration, survival, and creation would consume me.</p>
+<p>At the time, it was the start of the pandemic. I was confined to a small apartment writing code all day, and Minecraft offered me a simulated wilderness to roam. Trees, rivers, dirt, and stone became the raw materials of a different kind of life, one where I could mine, craft, and shape the world.</p>
+<p>So, I bought my own copy of the game and accepted my friend’s invitation to his server. I remember almost dying on my first login. I spawned a distance from my friend’s base with no resources, equipment, armor, or weapons. Night was closing in fast. I tried to make my way by following his verbal directions. Night fell, and zombies swarmed, but he rescued me by resetting the time so that morning sunlight would burn them away.</p>
+<p>From there, he guided me through the essentials. He handed me iron armor, showed me his bases and Nether tunnels, and encouraged me to build my own nearby. Watching his constructions revealed how much artistry could live inside such a blocky, retro world. It was a sweet gift when he gave me my first fire-enchanted bow, perhaps even a rite of passage.</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Happy 9th Anniversary NMS!</title>
+      <link>/games/no-mans-sky/happy9th/</link>
+      <pubDate>Fri, 29 Aug 2025 16:30:00 -0700</pubDate>
+      <guid>/games/no-mans-sky/happy9th/</guid>
+      <description>&lt;h3 id="introduction"&gt;Introduction&lt;/h3&gt;
+&lt;p&gt;This month marks the ninth anniversary of the release of &lt;em&gt;No Man’s Sky&lt;/em&gt;, first published in 2016. Its launch generated extraordinary hype, but excitement soon gave way to disappointment before years of updates transformed the game into something far beyond its original form.&lt;/p&gt;
+&lt;p&gt;I followed that launch with interest, not because of its marketing, but because of its technical idea. I had long been fascinated by procedural generation, first through Benoît Mandelbrot’s &lt;em&gt;The Fractal Geometry of Nature&lt;/em&gt; (1983). The thought that mathematical patterns and pseudo-random generators could create entire planets felt like a direct application of that theory. When I finally played the game seriously in 2023, I saw both its possibilities and its flaws. The planetary biomes—radioactive, toxic, cold, hot, desert, and hospitable—introduced hazards and defined local economies. Yet their repetition made the differences difficult to perceive. Critics noticed the same issue at launch: Philip Kollar (2016) argued that survival mechanics overshadowed exploration, while Sam Machkovech (2016) praised the technical achievement but described the gameplay as monotonous. I think of this as the “oatmeal problem”: each bowl is technically unique, but one day’s serving feels very much like the last.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h3 id="introduction">Introduction</h3>
+<p>This month marks the ninth anniversary of the release of <em>No Man’s Sky</em>, first published in 2016. Its launch generated extraordinary hype, but excitement soon gave way to disappointment before years of updates transformed the game into something far beyond its original form.</p>
+<p>I followed that launch with interest, not because of its marketing, but because of its technical idea. I had long been fascinated by procedural generation, first through Benoît Mandelbrot’s <em>The Fractal Geometry of Nature</em> (1983). The thought that mathematical patterns and pseudo-random generators could create entire planets felt like a direct application of that theory. When I finally played the game seriously in 2023, I saw both its possibilities and its flaws. The planetary biomes—radioactive, toxic, cold, hot, desert, and hospitable—introduced hazards and defined local economies. Yet their repetition made the differences difficult to perceive. Critics noticed the same issue at launch: Philip Kollar (2016) argued that survival mechanics overshadowed exploration, while Sam Machkovech (2016) praised the technical achievement but described the gameplay as monotonous. I think of this as the “oatmeal problem”: each bowl is technically unique, but one day’s serving feels very much like the last.</p>
+<p>Now, in 2025, Hello Games continues to expand the title. The most recent update, <em>Voyagers</em>, introduces corvette-class ships with explorable interiors and a reworking of planetary systems (Hello Games, 2025). After a year away, I plan not only to return but also to begin a series of blog articles. Some will offer practical hints for play, others will reflect on the game as a design experiment, and still others will narrate the events of my own sessions as I dedicate one hour each day to play.</p>
+<h3 id="references">References</h3>
+<p>Hello Games. (2025, August). <em>Voyagers: Introducing Update 6.0</em>. <em>No Man’s Sky</em>. <a href="https://www.nomanssky.com/voyagers-update/">https://www.nomanssky.com/voyagers-update/</a></p>
+<p>Kollar, P. (2016, August 9). <em>No Man’s Sky isn’t the game I expected: Thoughts on the first 10 hours</em>. <em>Polygon</em>. <a href="https://www.polygon.com/features/2016/8/9/12408750/no-mans-sky-first-impressions-review-preview-10-hours/">https://www.polygon.com/features/2016/8/9/12408750/no-mans-sky-first-impressions-review-preview-10-hours/</a></p>
+<p>Machkovech, S. (2016, August 15). <em>No Man’s Sky review: Total eclipse of the galaxy’s heart</em>. <em>Ars Technica</em>. <a href="https://arstechnica.com/gaming/2016/08/no-mans-sky-review-total-eclipse-of-the-galaxys-heart/">https://arstechnica.com/gaming/2016/08/no-mans-sky-review-total-eclipse-of-the-galaxys-heart/</a></p>
+<p>Mandelbrot, B. B. (1983). <em>The fractal geometry of nature</em> (Updated and augmented.). W.H. Freeman.</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Privacy Policy</title>
+      <link>/privacy/</link>
+      <pubDate>Fri, 18 Jul 2025 00:00:00 -0700</pubDate>
+      <guid>/privacy/</guid>
+      <description>&lt;h2 id="privacy-policy"&gt;Privacy Policy&lt;/h2&gt;
+&lt;p&gt;This website is statically generated and serves pre-rendered pages. It does not include dynamic content, user logins, or form submissions. Visitors may access and read content without providing any personal data.&lt;/p&gt;
+&lt;h2 id="personal-data-collection"&gt;Personal Data Collection&lt;/h2&gt;
+&lt;p&gt;The website does not collect personal information from visitors. There are no registration forms, comment sections, contact forms, or upload features. As such, no personally identifiable information is stored or processed by the site.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h2 id="privacy-policy">Privacy Policy</h2>
+<p>This website is statically generated and serves pre-rendered pages. It does not include dynamic content, user logins, or form submissions. Visitors may access and read content without providing any personal data.</p>
+<h2 id="personal-data-collection">Personal Data Collection</h2>
+<p>The website does not collect personal information from visitors. There are no registration forms, comment sections, contact forms, or upload features. As such, no personally identifiable information is stored or processed by the site.</p>
+<h2 id="cookies">Cookies</h2>
+<p>The website may use strictly necessary cookies to support basic security, performance, or availability functions. These cookies are set by the hosting infrastructure and do not collect personal data or track users across sites. They are essential to ensure that the website operates reliably and securely.</p>
+<h2 id="embedded-content">Embedded Content</h2>
+<p>Some pages may include embedded content, such as videos hosted on YouTube. Embedded content from external websites behaves as if the visitor has accessed the external site directly. These third-party services may set cookies, collect data, or track interactions. Such behavior is governed by the respective third party’s privacy policy, not this site.</p>
+<h2 id="analytics">Analytics</h2>
+<p>This site does not use analytics or tracking services. Visitor behavior is not recorded or analyzed.</p>
+<h2 id="data-sharing-and-retention">Data Sharing and Retention</h2>
+<p>Because no personal data is collected, no information is retained or shared with third parties.</p>
+<h2 id="your-rights">Your Rights</h2>
+<p>As this website does not collect or store personal data, there is no personal information to access, correct, or delete.</p>
+<h2 id="contact">Contact</h2>
+<p>If you have questions about this privacy policy, please contact: <a href="mailto:nobody@example.com">nobody@example.com</a></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Who is R. Brasher</title>
+      <link>/blog/who-is-rbrasher/</link>
+      <pubDate>Sat, 08 Mar 2025 00:00:00 -0700</pubDate>
+      <guid>/blog/who-is-rbrasher/</guid>
+      <description>&lt;h3 id="who-is-r-brasher"&gt;Who is R Brasher&lt;/h3&gt;
+&lt;p&gt;I struggle with this question, maybe more than I should. I could identify myself by my name, but a name is just a symbol. Knowing a symbol without knowing what it represents is the same as not knowing anything at all.&lt;/p&gt;
+&lt;p&gt;I could identify myself by telling you whom I know. That would go a fair distance, because our identities all are greatly influenced by our social context. However, identifying myself by naming other people would not tell you who they are. Alas, it would be no different logically than merely naming myself.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h3 id="who-is-r-brasher">Who is R Brasher</h3>
+<p>I struggle with this question, maybe more than I should. I could identify myself by my name, but a name is just a symbol. Knowing a symbol without knowing what it represents is the same as not knowing anything at all.</p>
+<p>I could identify myself by telling you whom I know. That would go a fair distance, because our identities all are greatly influenced by our social context. However, identifying myself by naming other people would not tell you who they are. Alas, it would be no different logically than merely naming myself.</p>
+<p>I could identify myself by telling you what I do. By education I am a mathematician, so I do math. By profession I am a machine learning engineer, so I do machine learning. My hobbies are numerous, so I do many things.</p>
+<p>By themselves, those things give you some understanding of who I am in that they give you some idea of what I might do in the future. On the other hand, unless you are a prospective employer, why would you care about my current profession, my credentials and those skills I develop outside of work.</p>
+<p>What is left, my political inclinations and my religious beliefs? That might tell you something which would give you opinions about me, but only because that would put me in some group of which you yourself are or are not a part. Telling that to people I already know well would only lead either to empty agreement or pointless argument. Providing that information to strangers would be useless at best and dangerous at worst.</p>
+<p>Then, there is only one logical possibility left. I shall tell you what I am in the context of this blog. I am the writer. If you accept me as a teacher, then I will be the teacher. I will share some of my experiences day to day and try to make those experiences entertaining. I will write tutorials on my hobbies to share my skills. I will write short works of fiction that will be sketches for works that I might later publish in fuller form.</p>
+<p>I will write. That is my identity here. That is my purpose here. That is what you may expect here from me. There are no other promises that I can give you, and none other that I would intend to keep.</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>What is rbrasher.com</title>
+      <link>/blog/what-is-rbrasher/</link>
+      <pubDate>Sat, 08 Feb 2025 00:00:00 -0700</pubDate>
+      <guid>/blog/what-is-rbrasher/</guid>
+      <description>&lt;h3 id="what-is-rbrashercom"&gt;What is rbrasher.com&lt;/h3&gt;
+&lt;p&gt;These are my proving grounds. Here is where I test content before presenting to a wider audience.&lt;/p&gt;
+&lt;p&gt;Blogs still exist as a thing, but large social media sites come equipped with audience out of the box. The owner of a blog must seek their own audience, often by using other social media outlets as advertising platforms. That brings up the question of what value a blog can have under these conditions where large social media sites dominate social networks.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h3 id="what-is-rbrashercom">What is rbrasher.com</h3>
+<p>These are my proving grounds. Here is where I test content before presenting to a wider audience.</p>
+<p>Blogs still exist as a thing, but large social media sites come equipped with audience out of the box. The owner of a blog must seek their own audience, often by using other social media outlets as advertising platforms. That brings up the question of what value a blog can have under these conditions where large social media sites dominate social networks.</p>
+<p>Consider that social media sites have an incentive to decrease engagement with rival social media sites. That is in opposition to the interest of individual human beings to control their own social networks. I, R. Brasher want to own my connections. I want to control my relationships with other human beings. If I allow another human being or an organization to control my network and my relationships, then I am yielding control of my personal life. To grant anyone else the right to control my network is to yield my personal right to associate.</p>
+<p>My friendships must be my own friendships. My family is not the property of the state or large corporations or any other group than my family itself. If I do not have the right to change my professional connections, then I do not have control of my career or my employment, and that would make me close to being a slave.</p>
+<p>On the other hand, I cannot disregard the power of existing large social networks controlled by social media platforms. Not to use that power would be as limiting as allowing a particular social media platform to own my network outright.</p>
+<p>Hence, it seems urgent to develop a practical strategy for dealing with social media without granting control to particular social media platforms. This blog is part of my strategy. By having this blog I can publish articles in a rough form and seek feedback from those friends interested enough to inspect my content before it is refined enough to present to a wider audience on larger platforms.</p>
+<p>These are my proving grounds. This is the place where I show content without worrying that it will be unsuitable for strangers to view.</p>
+<p>This is also a nexus between social media sites. While I must use those sites to promote myself and my content, it is not at all in my interest to confine my social network to those sites. Here I can guide friends and associates to join my networks in other locations, both personal and professional.</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>I am Reuben Brasher</title>
+      <link>/blog/i-am-reuben-brasher/</link>
+      <pubDate>Thu, 09 Jan 2025 00:00:00 -0700</pubDate>
+      <guid>/blog/i-am-reuben-brasher/</guid>
+      <description>&lt;h3 id="i-am-reuben-brasher"&gt;I Am Reuben Brasher&lt;/h3&gt;
+&lt;p&gt;My name is Reuben Brasher, and I believe in the power of human reason to improve our lives. In my years working in the tech industry, I have sought opportunities to collaborate with teams that share this belief. While there is something noble in any collective endeavor to produce a product, the product itself cannot be the ultimate goal, nor can mere profit from selling a successful product. To the customer who purchases a product, that product can either benefit or harm them, and the team that creates that product must have the wisdom to ask which of these outcomes will occur.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h3 id="i-am-reuben-brasher">I Am Reuben Brasher</h3>
+<p>My name is Reuben Brasher, and I believe in the power of human reason to improve our lives. In my years working in the tech industry, I have sought opportunities to collaborate with teams that share this belief. While there is something noble in any collective endeavor to produce a product, the product itself cannot be the ultimate goal, nor can mere profit from selling a successful product. To the customer who purchases a product, that product can either benefit or harm them, and the team that creates that product must have the wisdom to ask which of these outcomes will occur.</p>
+<p>I am a mathematician and a machine learning engineer. In 2014, I began my career in industry. This was an extraordinary period during which I was privileged to participate in the development of machine learning (ML) and mobile applications for a major corporation. It was during those years that ML, in the form of neural network architectures, became a practical solution due to the availability of consumer GPUs capable of fast linear algebra operations. My mathematical background provided me with an understanding of gradient descent, information theory, communication theory, and probability theory, which underlie ML.</p>
+<p>Ethical considerations began to arise as mobile applications and social media became increasingly important to consumers worldwide. While mobile devices placed unprecedented power for communication and computation in the pockets of ordinary people, they also threatened privacy in surprising ways, as the devices effectively monitored user location and social activities continuously. App makers suddenly had the ability to track individuals, and also the motivation to use that information for commercial gain. For machine learning experts, the temptation to gather data at the cost of user privacy became significant.</p>
+<p>Thus, I have worked for teams that understood the intersection of ethical principles, agile development, and human-centered design. Agile development prioritizes people over processes and tools. When implemented properly, agile places the highest precedence on the value of both the human members of the team and the human customers, ensuring that human value comes first for the practical reasons that humans do the work and buy the product. Human-centered design places humans at the center as the measure of correctness. Both the agile and human-centered design philosophies effectively build a feedback loop between the human participants in product development and the technology, which naturally results in greater efficiency and ethical conduct.</p>
+<p>Friends, I want to build beautiful things, but I insist on doing so for the right reasons. Even before GDPR and CCPA, every team I worked with understood that customers own their data and that no company has the right to impose an experience on any human being without first seeking consent and understanding. ML and AI are powerful tools that can help people liberate themselves, but only if used in ways that allow people to build community with consideration for privacy.</p>
+<p>My experience in developing software and leading teams is what I offer to the world. At this moment, I am not seeking employment, but I am willing to consider alliances and partnerships with like-minded people. If you also wish to build teams dedicated to producing powerful, attractive products, then it would be pleasant for us to speak. If you wish to use technology for the public good, then consider me a friend.</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>100 Words</title>
+      <link>/blog/100-words/</link>
+      <pubDate>Wed, 08 Jan 2025 00:00:00 -0700</pubDate>
+      <guid>/blog/100-words/</guid>
+      <description>&lt;h3 id="100-words"&gt;100 Words&lt;/h3&gt;
+&lt;p&gt;Now is your chance, your one chance. Quickly and without thought, choose one hundred words.&lt;/p&gt;
+&lt;p&gt;You have met a stranger, a person about whom you know nothing except that this person holds the key to your fate, and you have only one hundred words you can speak before this person decides whether to leaves and be gone forever or to stay and be your loyal friend and powerful ally.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h3 id="100-words">100 Words</h3>
+<p>Now is your chance, your one chance. Quickly and without thought, choose one hundred words.</p>
+<p>You have met a stranger, a person about whom you know nothing except that this person holds the key to your fate, and you have only one hundred words you can speak before this person decides whether to leaves and be gone forever or to stay and be your loyal friend and powerful ally.</p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>San Francisco Sunshine Ordinance</title>
+      <link>/blog/san-francisco-sunshine-ordinance/</link>
+      <pubDate>Wed, 21 Aug 2024 00:00:00 -0700</pubDate>
+      <guid>/blog/san-francisco-sunshine-ordinance/</guid>
+      <description>&lt;h3 id="san-francisco-sunshine-ordinance"&gt;San Francisco Sunshine Ordinance&lt;/h3&gt;
+&lt;p&gt;The San Francisco Sunshine Ordinance was enacted in 1993 and amended by Proposition G in 1999 (City and County of San Francisco, 1999). The ordinance was created to ensure that the operations of the local government are conducted openly and transparently, allowing the public full access to government decisions and actions. It reflects the belief that the government’s duty is to serve the public openly and that the people have a fundamental right to know what their government is doing. It acknowledges the importance of public access to information for a healthy democracy and emphasizes that secrecy in government should be rare and strictly limited. The ordinance also aims to hold public officials accountable for any attempts to conduct government business in secret, ensuring that the people of San Francisco remain in control of their government.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h3 id="san-francisco-sunshine-ordinance">San Francisco Sunshine Ordinance</h3>
+<p>The San Francisco Sunshine Ordinance was enacted in 1993 and amended by Proposition G in 1999 (City and County of San Francisco, 1999). The ordinance was created to ensure that the operations of the local government are conducted openly and transparently, allowing the public full access to government decisions and actions. It reflects the belief that the government’s duty is to serve the public openly and that the people have a fundamental right to know what their government is doing. It acknowledges the importance of public access to information for a healthy democracy and emphasizes that secrecy in government should be rare and strictly limited. The ordinance also aims to hold public officials accountable for any attempts to conduct government business in secret, ensuring that the people of San Francisco remain in control of their government.</p>
+<p>The San Francisco Sunshine Ordinance establishes the San Francisco Sunshine Ordinance Task Force (SOTF) to advise the Board of Supervisors and other city departments on implementing the Sunshine Ordinance and ensuring that city government meetings and decisions are open and transparent to the public (Sunshine Ordinance Task Force, n.d.-b).</p>
+<p>Citizens can request documents from the San Francisco government by submitting a request to the relevant department. The cost for obtaining documents is typically based on the actual costs of duplication, which might vary. Documents can be provided in both physical and electronic formats, depending on the preference of the requester and the availability of the records. Electronic records are generally available at a lower cost or for free if they are easily accessible. Departments may charge a fee of ten cents per page and for postage. There does not seem to be a requirement that the documents be made available in a particular format such as electronic (Sunshine Ordinance Task Force, n.d.-a).</p>
+<p>The San Francisco Sunshine Ordinance of 1999 outlines the process for obtaining public records and details the responsibilities of city departments to provide access to documents, including electronic records, and mandates the creation of an index of public records. It also specifies that certain types of information, such as drafts, litigation materials, and personnel information, must be disclosed, emphasizing minimal withholding and prompt responses to requests (City and County of San Francisco, 1999).</p>
+<p>In 2022, there was a dispute between Dennis Herrera, General Manager of the San Francisco Public Utilities Commission, and the Sunshine Ordinance Task Force regarding what Herrera considered minor infractions related to public records. The Task Force accused Herrera of willfully violating transparency rules by failing to list meeting topics on his calendar, a requirement under city law. Herrera defended his actions, arguing that the oversight was unintentional and occurred during his transition to a new role. The Task Force planned to refer the issue to the Ethics Commission for further investigation (Elder, 2022).</p>
+<p>In another recent example, the San Francisco Department of Homelessness and Supportive Housing (HSH) was found in violation of the city’s Sunshine Ordinance by the Sunshine Ordinance Task Force. The department failed to provide public records in a timely manner, delaying key documents requested by Bay City News that were related to a vehicle triage center and a trailer encampment. The Task Force ruled that HSH’s “rolling production” of documents was a tactic to withhold potentially damaging information, violating transparency rules (Dworetzky, 2024).</p>
+<h3 id="references"><strong>References</strong></h3>
+<p>City and County of San Francisco. (1999). <em>San Francisco Sunshine Ordinance</em> (Chapter 67, Ordinance No. 265-93). <a href="https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_admin/0-0-0-19477">https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_admin/0-0-0-19477</a></p>
+<p>Dworetzky, J. (2024, May 3). San Francisco homelessness agency found to violate ‘Sunshine Ordinance’. <em>Bay City News</em>. <a href="https://localnewsmatters.org/2024/05/03/san-francisco-homelessness-agency-found-to-violate-sunshine-ordinance/">https://localnewsmatters.org/2024/05/03/san-francisco-homelessness-agency-found-to-violate-sunshine-ordinance/</a></p>
+<p>Elder, J. (2022, September 15). Herrera fires back at Sunshine Ordinance Task Force. <em>The Examiner.</em> Updated October 23, 2023. <a href="https://www.sfexaminer.com/news/herrera-fires-back-at-sunshine-ordinance-task-force/article_c6c15318-34f7-11ed-9a5f-8f440495991f.html">https://www.sfexaminer.com/news/herrera-fires-back-at-sunshine-ordinance-task-force/article_c6c15318-34f7-11ed-9a5f-8f440495991f.html</a></p>
+<p>Sunshine Ordinance Task Force. (n.d.-a). <em>Frequently asked questions</em>. City and County of San Francisco. <a href="https://www.sfgov.org/sunshine/frequently-asked-questions">https://www.sfgov.org/sunshine/frequently-asked-questions</a></p>
+<p>Sunshine Ordinance Task Force. (n.d.-b). <em>Sunshine Ordinance Task Force</em>. City and County of San Francisco. <a href="https://www.sfgov.org/sunshine/">https://www.sfgov.org/sunshine/</a></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Research topic proposal</title>
+      <link>/ml-ai/ethical/2024-project-proposal/</link>
+      <pubDate>Tue, 09 Jan 2024 00:00:00 -0700</pubDate>
+      <guid>/ml-ai/ethical/2024-project-proposal/</guid>
+      <description>&lt;p&gt;Data science and machine learning rely on data. Commercial applications using data must follow legal and ethical guidelines for gathering, processing, and retaining customer or public data. The topic I propose is a review of data governance practices, machine learning ethics, and how informatics professionals, machine learning engineers, systems designers, and policy activists can monitor data governance, privacy policies, and machine model behavior.&lt;/p&gt;
+&lt;p&gt;Laws such as the GDPR and CCPA have defined the rights of customers to control what companies know about them (European Union, 2016; California Legislature, 2018). These and similar laws ensure that people have the right to know what data exists about them and the right to be forgotten. The new EU Artificial Intelligence Act (AI Act), which came into force on August 1, 2024, is likely the first of many new laws that will attempt to regulate ML and AI (European Union, 2024). Like the GDPR and CCPA, it will impose requirements on data collection and governance, but it will also now impose requirements on machine learning model governance.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<p>Data science and machine learning rely on data. Commercial applications using data must follow legal and ethical guidelines for gathering, processing, and retaining customer or public data. The topic I propose is a review of data governance practices, machine learning ethics, and how informatics professionals, machine learning engineers, systems designers, and policy activists can monitor data governance, privacy policies, and machine model behavior.</p>
+<p>Laws such as the GDPR and CCPA have defined the rights of customers to control what companies know about them (European Union, 2016; California Legislature, 2018). These and similar laws ensure that people have the right to know what data exists about them and the right to be forgotten. The new EU Artificial Intelligence Act (AI Act), which came into force on August 1, 2024, is likely the first of many new laws that will attempt to regulate ML and AI (European Union, 2024). Like the GDPR and CCPA, it will impose requirements on data collection and governance, but it will also now impose requirements on machine learning model governance.</p>
+<p>Because the EU AI Act is a new law, its consequences may not yet be immediately apparent, but it addresses issues that have concerned machine learning practitioners, ethicists, and privacy activists for years. In 2016, Microsoft released the Tay Twitter bot, which began tweeting antisemitic and racist messages within 24 hours (Prahl &amp; Goh, 2021). Buolamwini and Gebru (2018) examined bias in commercial facial recognition systems from IBM, Microsoft, and Face++, which consistently showed significant accuracy disparities based on gender and skin type.</p>
+<p>In recent years, interest in generative AI has exploded, with ChatGPT being one of the first LLMs to reach the status of a killer app (OpenAI, n.d.; Roumeliotis &amp; Tselikas, 2023). Slightly before this surge in popularity, Bender et al. (2021) issued their famous warnings that large language models could display dangerous behaviors if trained on uncurated large datasets scraped from the internet. Since then, many scientists, activists, and concerned citizens have expressed fears and doubts about ethical problems and intellectual property rights issues related to large models trained on datasets containing unacknowledged copyrighted material and toxic content (Birhane et al., 2024; Gebru, 2019; Raji et al., 2020).</p>
+<p>There are no easy answers to the ethical problems posed by ML and AI because AI ethics reflects deeper issues that have always existed in human society. There are voices claiming that racism, prejudice, and other forms of discrimination have been resolved and no longer require laws or public policies. However, a simple search engine query on any sensitive topic will likely reveal content filled with hatred. That AI tends to be an accurate mirror of human society is not an excuse. AI is now a part of society, and humans will learn to imitate the behavior of AI just as AI learns to imitate human behavior. Any ML system allowed to replicate bigoted human behavior without intervention is certain to amplify the harm humans already inflict on each other.</p>
+<p>There is no excuse for a machine learning engineer or system designer to neglect precaution. Now may be our best, perhaps only, chance to set an ethical and human trajectory for automated systems to follow for the rest of our lives. We have a responsibility in the industry to avoid the easy path of unconsciously profiting from uncontrolled AI. This requires investing in curated datasets collected with the consent of data authors and oversight by a diverse external community. We must monitor deployed models’ behavior and measure not only their profitability but also their societal benefit.</p>
+<h3 id="article-analysis">Article Analysis</h3>
+<h4 id="gebru-and-buolamwini-2018"><strong>Gebru and Buolamwini (2018)</strong></h4>
+<p>Buolamwini and Timnit Gebru (2018) investigated bias in commercial AI gender classification systems by analyzing their performance across different gender and skin tone subgroups. The study found that darker-skinned females experience significantly higher error rates compared to lighter-skinned males, revealing systemic bias in these systems. The findings highlight the need for more diverse and balanced datasets, transparency in AI development, and improved algorithms to ensure fair and equitable performance across all demographic groups in facial recognition technology.</p>
+<p>Timnit Gebru and Joy Buolamwini are two of the most influential researchers in AI ethics. Buolamwini is the founder of the Algorithmic Justice League (Algorithmic Justice League, n.d.). Timnit Gebru was famously driven out of Google in 2020, supposedly because of the then-unpublished paper “On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?” (Heikkilä, 2020; Bender et al., 2021).</p>
+<h4 id="boyd-2021"><strong>Boyd (2021)</strong></h4>
+<p>Boyd (2021) investigates how “Datasheets for Datasets,” a tool for dataset documentation, can help ML engineers recognize and understand ethical issues in training data. Through a study where ML engineers were tasked with ethical decision-making using problematic datasets, it was found that those provided with Datasheets were more likely to notice ethical concerns early and frequently, demonstrating how such tools can enhance ethical sensitivity and support ethical decision-making in AI development.</p>
+<p>Boyd (2021) follows up on suggestions from Gebru et al. (2021), Bender and Friedman (2018), and Yang et al. (2018) for ethical disclosure guidelines and evaluates how machine learning engineers and data scientists become sensitive to ethical issues related to datasets and machine learning methodologies. This study is important for anyone seeking to build a data science team based on ethical principles.</p>
+<h4 id="prahl-and-goh-2021"><strong>Prahl and Goh (2021)</strong></h4>
+<p>Prahl and Goh (2021) analyze corporate communication strategies following AI failures using 23 case studies. It explores various response strategies such as apology, corrective action, denial, and a new “mirror strategy,” which attributes AI errors to societal issues. The study highlights how AI crises differ from traditional ones in terms of accountability and suggests that new crisis communication frameworks may be needed to effectively manage AI-related issues.</p>
+<p>While informatics professionals, data scientists, and engineers may not directly handle PR issues caused by AI disasters, they will still be called upon to explain what went wrong when such events occur. Therefore, it is wise to consider potential failures during the design and development of ML algorithms and to document steps for addressing issues before they arise. It is only common sense that those responsible for a system should be prepared to apologize when necessary and show a willingness and ability to identify and fix mistakes.</p>
+<h4 id="reddy-et-al-2020"><strong>Reddy et al. (2020)</strong></h4>
+<p>Reddy et al. (2020) propose a framework to address ethical, regulatory, and safety concerns related to AI in healthcare. It highlights challenges such as bias, privacy, and trust, and suggests a governance model centered on fairness, transparency, trustworthiness, and accountability. The model aims to guide AI’s integration into clinical care by ensuring responsible use, ethical compliance, and safeguarding patient rights, thereby fostering trust among healthcare providers and patients in AI-driven tools.</p>
+<p>While the proposed framework is aimed at AI in healthcare, the principles of fairness, transparency, trustworthiness, and accountability apply to AI, ML, and data science in any context. Specialists in industries beyond healthcare should find this framework adaptable.</p>
+<h3 id="references">References</h3>
+<p>Algorithmic Justice League. (n.d.). <em>Algorithmic Justice League</em>. Retrieved September 1, 2024, from <a href="https://www.ajl.org/">https://www.ajl.org/</a></p>
+<p>Bender, E. M., &amp; Friedman, B. (2018). Data statements for natural language processing: Toward mitigating system bias and enabling better science. <em>Transactions of the Association for Computational Linguistics, 6</em>, 587–604. <a href="https://doi.org/10.1162/tacl_a_00041">https://doi.org/10.1162/tacl_a_00041</a></p>
+<p>Bender, E. M., Gebru, T., McMillan-Major, A., &amp; Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? <em>Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency</em>, 610–623. <a href="https://doi.org/10.1145/3442188.3445922">https://doi.org/10.1145/3442188.3445922</a></p>
+<p>Birhane, A., Dehdashtian, S., Prabhu, V., &amp; Boddeti, V. (2024). The dark side of dataset scaling: Evaluating racial classification in multimodal models. <em>Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency</em>, 1229–1244. <a href="https://doi.org/10.1145/3630106.3658968">https://doi.org/10.1145/3630106.3658968</a></p>
+<p>Boyd, K. L. (2021). Datasheets for datasets help ML engineers notice and understand ethical issues in training data. <em>Proceedings of the ACM on Human-Computer Interaction, 5</em>(CSCW2), 1–27. <a href="https://doi.org/10.1145/3479582">https://doi.org/10.1145/3479582</a></p>
+<p>Buolamwini, J., &amp; Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. In <em>Conference on Fairness, Accountability and Transparency</em> (pp. 77–91). PMLR. <a href="https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf">https://proceedings.mlr.press/v81/buolamwini18a/buolamwini18a.pdf</a></p>
+<p>California Legislature. (2018). <em>California Consumer Privacy Act of 2018 (Assembly Bill No. 375)</em>. <a href="https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180AB375">https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=201720180AB375</a></p>
+<p>European Union. (2016). <em>Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation)</em>. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02016R0679-20160504&amp;qid=1532348683434">https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02016R0679-20160504&amp;qid=1532348683434</a></p>
+<p>European Union. (2024). <em>Regulation (EU) 2024/1689 of the European Parliament and of the Council of 12 July 2024 on artificial intelligence (Artificial Intelligence Act)</em>. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689">https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689</a></p>
+<p>Gebru, T. (2019). Oxford handbook on AI ethics book chapter on race and gender. <em>arXiv</em>. <a href="https://doi.org/10.48550/arxiv.1908.06165">https://doi.org/10.48550/arxiv.1908.06165</a></p>
+<p>Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., Iii, H. D., &amp; Crawford, K. (2021). Datasheets for datasets. <em>Communications of the ACM, 64</em>(12), 86–92.</p>
+<p>Heikkilä, M. (2020, December 4). Google reportedly forced out a top AI ethics researcher, and thousands of her colleagues are protesting. <em>MIT Technology Review</em>. <a href="https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/">https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/</a></p>
+<p>Jobin, A., Ienca, M., &amp; Vayena, E. (2019). The global landscape of AI ethics guidelines. <em>Nature Machine Intelligence, 1</em>(9), 389–399. <a href="https://arxiv.org/abs/1906.11668">https://arxiv.org/abs/1906.11668</a></p>
+<p>OpenAI. (n.d.). <em>ChatGPT</em>. OpenAI. <a href="https://openai.com/index/chatgpt/">https://openai.com/index/chatgpt/</a> (Accessed August 29, 2024)</p>
+<p>Prahl, A., &amp; Goh, W. W. P. (2021). “Rogue machines” and crisis communication: When AI fails, how do companies publicly respond? <em>Public Relations Review, 47</em>(4), 102077. <a href="https://doi.org/10.1016/j.pubrev.2021.102077">https://doi.org/10.1016/j.pubrev.2021.102077</a></p>
+<p>Raji, I. D., Gebru, T., Mitchell, M., Buolamwini, J., Lee, J., &amp; Denton, E. (2020). Saving face: Investigating the ethical concerns of facial recognition auditing. <em>AIES 2020 – Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society</em>, 145–151. <a href="https://doi.org/10.1145/3375627.3375820">https://doi.org/10.1145/3375627.3375820</a></p>
+<p>Reddy, S., Allan, S., Coghlan, S., &amp; Cooper, P. (2020). A governance model for the application of AI in health care. <em>Journal of the American Medical Informatics Association, 27</em>(3), 491–497. <a href="https://doi.org/10.1093/jamia/ocz192">https://doi.org/10.1093/jamia/ocz192</a></p>
+<p>Roumeliotis, K. I., &amp; Tselikas, N. D. (2023). ChatGPT and Open-AI models: A preliminary review. <em>Future Internet, 15</em>(6), 192. <a href="https://doi.org/10.3390/fi15060192">https://doi.org/10.3390/fi15060192</a></p>
+<p>Yang, K., Stoyanovich, J., Asudeh, A., Howe, B., Jagadish, H. V., &amp; Miklau, G. (2018). A nutritional label for rankings. <em>arXiv</em>. <a href="https://doi.org/10.48550/arxiv.1804.07890">https://doi.org/10.48550/arxiv.1804.07890</a></p>
+]]></content:encoded>
+    </item>
+    <item>
+      <title>Hello, World!</title>
+      <link>/coding/hello-world/</link>
+      <pubDate>Mon, 10 Apr 2023 00:00:00 -0700</pubDate>
+      <guid>/coding/hello-world/</guid>
+      <description>&lt;h3 id="hello-world"&gt;Hello, World!&lt;/h3&gt;
+&lt;p&gt;In C, this is said as&lt;/p&gt;
+
+
+
+
+
+
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"&gt;&lt;code class="language-c" data-lang="c"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;#include&lt;/span&gt; &lt;span style="color:#75715e"&gt;&amp;lt;stdio.h&amp;gt;&lt;/span&gt;&lt;span style="color:#75715e"&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#75715e"&gt;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;int&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;main&lt;/span&gt;() {
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;    &lt;span style="color:#a6e22e"&gt;printf&lt;/span&gt;(&lt;span style="color:#e6db74"&gt;&amp;#34;Hello World!&amp;#34;&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;    &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; &lt;span style="color:#ae81ff"&gt;0&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;}&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;In Python, this is more concisely said as&lt;/p&gt;
+
+
+
+
+
+
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"&gt;&lt;code class="language-python" data-lang="python"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;print(&lt;span style="color:#e6db74"&gt;&amp;#39;Hello World!&amp;#39;&lt;/span&gt;)&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+&lt;p&gt;This is a traditional greeting to novice coders from textbook writers and tutorial bloggers. There is nothing wrong with textbooks or tutorials, but there are many of them already. Hence, let this one not be another one, but do take the greeting as it is in its most literal sense.&lt;/p&gt;</description>
+      <content:encoded><![CDATA[<h3 id="hello-world">Hello, World!</h3>
+<p>In C, this is said as</p>
+
+
+
+
+
+
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-c" data-lang="c"><span style="display:flex;"><span><span style="color:#75715e">#include</span> <span style="color:#75715e">&lt;stdio.h&gt;</span><span style="color:#75715e">
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">int</span> <span style="color:#a6e22e">main</span>() {
+</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">printf</span>(<span style="color:#e6db74">&#34;Hello World!&#34;</span>);
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#ae81ff">0</span>;
+</span></span><span style="display:flex;"><span>}</span></span></code></pre></div>
+<p>In Python, this is more concisely said as</p>
+
+
+
+
+
+
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>print(<span style="color:#e6db74">&#39;Hello World!&#39;</span>)</span></span></code></pre></div>
+<p>This is a traditional greeting to novice coders from textbook writers and tutorial bloggers. There is nothing wrong with textbooks or tutorials, but there are many of them already. Hence, let this one not be another one, but do take the greeting as it is in its most literal sense.</p>
+<p>Here is the first post of this blog.</p>
+<p>Hello.</p>
+<p>World.</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

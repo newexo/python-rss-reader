@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/">
+
+  <channel>
+    <title>Example Feed 2</title>
+    <link>https://example.org/</link>
+    <description>Second sample RSS feed</description>
+
+    <item>
+      <title>Post 1 with CDATA</title>
+      <link>https://example.org/post1</link>
+      <description>
+        &lt;p&gt;This is a short summary of Post 1.&lt;/p&gt;
+        &lt;p&gt;It contains HTML tags that have been escaped.&lt;/p&gt;
+      </description>
+      <content:encoded><![CDATA[
+        <p>This is the full HTML content of Post 1.</p>
+        <p>It includes <b>bold</b> text, links, and other markup.</p>
+        <p>It may also contain non-breaking spaces&nbsp;like&nbsp;this.</p>
+      ]]></content:encoded>
+    </item>
+
+    <item>
+      <title>Plain Title</title>
+      <link>https://example.org/post2</link>
+      <description>
+        &lt;p&gt;Short description with HTML entities like &amp;nbsp;.&lt;/p&gt;
+      </description>
+      <content:encoded><![CDATA[
+        <p>This is the full HTML content of Post 2.</p>
+        <p>It includes &nbsp;non-breaking&nbsp;spaces and <i>italic text</i>.</p>
+      ]]></content:encoded>
+    </item>
+
+  </channel>
+</rss>

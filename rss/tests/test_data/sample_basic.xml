@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Example Feed</title>
+    <link>https://example.com/</link>
+    <description>A minimal RSS example</description>
+
+    <item>
+      <title>First Post</title>
+      <link>https://example.com/first</link>
+      <description>This is the first entry in the example feed.</description>
+    </item>
+
+    <item>
+      <title>Second Post</title>
+      <link>https://example.com/second</link>
+      <description>Another entry, testing multi-item parsing.</description>
+    </item>
+
+  </channel>
+</rss>

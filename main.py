@@ -1,85 +1,70 @@
 import argparse
 import requests
-import xml.etree.ElementTree as ET
 from colorama import Fore, Style, init
-from html import unescape
-import textwrap
+
+from rss import parser
 
 init(autoreset=True)
+
 
 DEFAULT_RSS_URL = "https://rbrasher.com/index.xml"
 
 
-def fetch_rss(url):
+def fetch_rss(url: str) -> str:
+    """
+    Fetch plain RSS XML text from the given URL.
+    Returning text rather than bytes simplifies parsing and testing.
+    """
     try:
-        response = requests.get(url, timeout=10)
-        response.raise_for_status()
-        return response.content
+        resp = requests.get(url, timeout=10)
+        resp.raise_for_status()
+        return resp.text
     except requests.RequestException as exc:
-        raise RuntimeError(f"Failed to fetch RSS feed: {exc}")
+        raise RuntimeError(f"Failed to fetch RSS feed: {exc}") from exc
 
 
-def parse_rss(xml_bytes):
-    try:
-        root = ET.fromstring(xml_bytes)
-        return root.findall(".//item")
-    except ET.ParseError as exc:
-        raise RuntimeError(f"Failed to parse RSS XML: {exc}")
+def display_item(item, *, width: int = 90):
+    """
+    Print an RSS item to the terminal using color formatting.
+    """
+    print(Fore.RED + Style.BRIGHT + item.title)
+    print(Fore.YELLOW + item.link)
 
-
-def extract(element, tag):
-    node = element.find(tag)
-    if node is not None and node.text:
-        return unescape(node.text.strip())
-    return ""
-
-
-def format_description(text, width=90):
-    clean = text.replace("<![CDATA[", "").replace("]]>", "")
-    clean = unescape(clean)
-    return textwrap.fill(clean, width=width)
-
-
-def display_item(title, link, description):
-    print(Fore.RED + Style.BRIGHT + title)
-    print(Fore.YELLOW + link)
-    if description:
+    if item.description:
         print()
-        print(format_description(description))
-    print("\n" + "-" * 90 + "\n")
+        # Let Python’s standard wrapper handle line length and spacing
+        from textwrap import fill
+
+        print(fill(item.description, width=width))
+
+    print("\n" + "-" * width + "\n")
 
 
 def build_arg_parser():
-    parser = argparse.ArgumentParser(
-        description="Simple terminal-based RSS reader."
-    )
-    parser.add_argument(
+    ap = argparse.ArgumentParser(description="Simple terminal-based RSS reader.")
+    ap.add_argument(
         "url",
         nargs="?",
         default=DEFAULT_RSS_URL,
-        help=f"RSS feed URL (default: {DEFAULT_RSS_URL})"
+        help=f"RSS feed URL (default: {DEFAULT_RSS_URL})",
     )
-    return parser
+    return ap
 
 
 def main():
-    parser = build_arg_parser()
-    args = parser.parse_args()
+    args = build_arg_parser().parse_args()
 
     print(Fore.CYAN + f"Loading RSS feed from: {args.url}\n")
 
-    xml_data = fetch_rss(args.url)
-    items = parse_rss(xml_data)
+    xml_text = fetch_rss(args.url)
+    items = parser.parse_rss(xml_text)
 
     if not items:
         print("No items found.")
         return
 
     for item in items:
-        title = extract(item, "title")
-        link = extract(item, "link")
-        description = extract(item, "description")
-        display_item(title, link, description)
+        display_item(item)
 
 
 if __name__ == "__main__":
